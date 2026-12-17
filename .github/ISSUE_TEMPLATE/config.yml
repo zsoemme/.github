@@ -1,0 +1,3 @@
+# Org-Standard aus segira/release-management gemeinsam/vorlagen/ISSUE_TEMPLATE/config.yml (Stand ce30f41). Dort ändern, nicht hier.
+# Leere Issues bleiben erlaubt, bis es Issue-Formulare gibt; dann auf false stellen und contact_links setzen.
+blank_issues_enabled: true
